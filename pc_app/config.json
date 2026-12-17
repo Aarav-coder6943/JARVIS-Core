@@ -1,0 +1,94 @@
+{
+  "ai": {
+    "provider": "ollama",
+    "ollama": {
+      "model": "mistral",
+      "base_url": "http://localhost:11434",
+      "temperature": 0.7,
+      "max_tokens": 500
+    },
+    "openai": {
+      "model": "gpt-4o-mini",
+      "api_key": "",
+      "temperature": 0.7,
+      "max_tokens": 500
+    },
+    "gemini": {
+      "model": "gemini-2.0-flash",
+      "api_key": "",
+      "temperature": 0.7,
+      "max_tokens": 500
+    },
+    "system_prompt": "You are JARVIS, a helpful AI assistant. Be concise, helpful, and slightly witty."
+  },
+  "speech": {
+    "engine": "whisper",
+    "wake_word": false,
+    "wake_word_detection": "hey_jarvis",
+    "energy_threshold": 300,
+    "pause_threshold": 0.8,
+    "phrase_time_limit": 5
+  },
+  "tts": {
+    "engine": "edge",
+    "voice": "en-US-JennyNeural",
+    "volume": 0.8,
+    "speed": 1.0
+  },
+  "display": {
+    "enabled": true,
+    "default_screen": "main",
+    "screen_timeout": 30,
+    "night_mode_start": "22:00",
+    "night_mode_end": "07:00",
+    "brightness": 1.0,
+    "auto_brightness": false
+  },
+  "system": {
+    "monitor_interval": 1.0,
+    "show_cpu": true,
+    "show_ram": true,
+    "show_gpu": false,
+    "show_network": true,
+    "show_disk": true,
+    "show_battery": true
+  },
+  "weather": {
+    "enabled": true,
+    "api_key": "",
+    "city": "New York",
+    "units": "metric"
+  },
+  "music": {
+    "enabled": true,
+    "source": "system",
+    "spotify_client_id": "",
+    "spotify_client_secret": ""
+  },
+  "notifications": {
+    "enabled": true,
+    "discord": false,
+    "whatsapp": false,
+    "email": false,
+    "calendar": false,
+    "windows_notifications": true
+  },
+  "websocket": {
+    "host": "0.0.0.0",
+    "port": 8765,
+    "ssl": false
+  },
+  "http": {
+    "host": "0.0.0.0",
+    "port": 5000
+  },
+  "esp32": {
+    "use_websocket": true,
+    "reconnect_delay": 3
+  },
+  "hotkey": {
+    "listen": "ctrl+shift+j",
+    "toggle_mic": "ctrl+shift+m",
+    "screensaver": "ctrl+shift+s"
+  }
+}
