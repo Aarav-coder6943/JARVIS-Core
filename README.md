@@ -81,6 +81,16 @@ AI_display/
 
 *Note: Some OLED modules have VIN instead of VCC. I2C address is typically 0x3C.*
 
+### System diagram
+
+```mermaid
+graph LR
+    L["Windows laptop<br/>Python backend, AI (Ollama / OpenAI / Gemini), TTS"] <-->|"WebSocket / HTTP (JSON)"| E["ESP32 DevKit"]
+    E <-->|"I2C (SDA 21 / SCL 22)"| O["SSD1306 OLED 128x64"]
+    L --> M["Microphone"]
+    L --> S["Speakers"]
+```
+
 ## Quick Start
 
 See [install.md](install.md) for full installation instructions.
